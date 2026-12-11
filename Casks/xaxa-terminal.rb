@@ -1,13 +1,13 @@
 cask "xaxa-terminal" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.14"
-  sha256 arm:   "0969ae3eecb79f2a99a2e0261080add299c68f9e6c7538cb5827b1a770b2d530",
-         intel: "6b276d0859157e608c97c98c2890d30dc19b32122034eec029ab64246c33a95b"
+  version "0.9.15"
+  sha256 arm:   "233b092c704d85bf1c5d404391aabe2bc28e9596c2b9a65c2616999ebed10d53",
+         intel: "9a0af263e9b3cab3f9587e27535cadabf8f4df1e5f07ad0cf1956d1171903f14"
 
   url "https://github.com/kilicberkay/XAXA-Terminal/releases/download/v#{version}/XAXA.Terminal_#{version}_#{arch}.dmg"
   name "XAXA Terminal"
-  desc "Local-only SSH, SFTP, FTP/FTPS, Telnet, serial and local terminal client"
+  desc "Local-only SSH, SFTP, FTP/FTPS, S3, WebDAV, VNC, RDP and terminal client"
   homepage "https://github.com/kilicberkay/XAXA-Terminal"
 
   depends_on macos: ">= :catalina"
