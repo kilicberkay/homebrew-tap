@@ -1,9 +1,9 @@
 cask "xaxa-terminal" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.17"
-  sha256 arm:   "bc7ffa827a4ce635250fbc61ac442200da3b0d4508c78522aad5a3fe39c41b02",
-         intel: "83516ebbbb38601780f767e6c9622c57b7790206874c9737ca08b2b91c045b53"
+  version "0.9.18"
+  sha256 arm:   "b90f2b039b37b1bd516a883e3dfe2006b8b9ae1e0d4541021355633ff4de686e",
+         intel: "130b23dbdf749cc91645475c3cdd3c1355e91c5c4b127cf643a7a9446048db2a"
 
   url "https://github.com/kilicberkay/XAXA-Terminal/releases/download/v#{version}/XAXA.Terminal_#{version}_#{arch}.dmg"
   name "XAXA Terminal"
